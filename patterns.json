@@ -1,0 +1,19 @@
+{
+  "patterns": [
+    {
+      "name": "failed_login",
+      "regex": "Failed password for",
+      "severity": "high"
+    },
+    {
+      "name": "invalid_user",
+      "regex": "Invalid user",
+      "severity": "medium"
+    },
+    {
+      "name": "sudo_command",
+      "regex": "sudo:.*COMMAND=",
+      "severity": "low"
+    }
+  ]
+}
